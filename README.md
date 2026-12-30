@@ -35,6 +35,15 @@ I am a sound engineer🎧 who makes audio for games🎮 and builds the Unity (C#
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1.svg?logo=postgresql&logoColor=white">
 </p>
 
+### 🎧 Game Audio and Music Production
+
+<p>
+  <img alt="Wwise" src="https://img.shields.io/badge/Wwise-00549F.svg?logo=wwise&logoColor=white">
+  <img alt="CRI ADX" src="https://img.shields.io/badge/CRI%20ADX-E60012.svg">
+  <img alt="Logic Pro X" src="https://img.shields.io/badge/Logic%20Pro%20X-333333.svg?logo=apple&logoColor=white">
+  <img alt="Nuendo" src="https://img.shields.io/badge/Nuendo-C90827.svg?logo=steinberg&logoColor=white">
+</p>
+
 ### 🎮 Game Development
 
 <p>
@@ -59,6 +68,14 @@ I am a sound engineer🎧 who makes audio for games🎮 and builds the Unity (C#
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E.svg?logo=nodedotjs&logoColor=white">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E.svg?logo=supabase&logoColor=white">
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000.svg?logo=vercel&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E.svg">
+</p>
+
+### 🤖 AI Coding Tools
+
+<p>
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757.svg?logo=claude&logoColor=white">
+  <img alt="Codex" src="https://img.shields.io/badge/Codex-000000.svg">
 </p>
 
 ## 🐎 Things I Have Made
