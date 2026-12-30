@@ -39,6 +39,7 @@ I am a sound engineer🎧 who makes audio for games🎮 and builds the Unity (C#
 
 <p>
   <img alt="Wwise" src="https://img.shields.io/badge/Wwise-00549F.svg?logo=wwise&logoColor=white">
+  <img alt="FMOD" src="https://img.shields.io/badge/FMOD-000000.svg?logo=fmod&logoColor=white">
   <img alt="CRI ADX" src="https://img.shields.io/badge/CRI%20ADX-E60012.svg">
   <img alt="Logic Pro X" src="https://img.shields.io/badge/Logic%20Pro%20X-333333.svg?logo=apple&logoColor=white">
   <img alt="Nuendo" src="https://img.shields.io/badge/Nuendo-C90827.svg?logo=steinberg&logoColor=white">
